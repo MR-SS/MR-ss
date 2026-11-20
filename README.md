@@ -27,22 +27,24 @@ My interests connect **practical engineering**, **open-source software security*
 <tr>
 <td width="50%" valign="top">
 
-**Application & Product Security**
-
-- Secure code review and application testing
-- Vulnerability assessment and remediation
-- Secure SDLC and risk-based security practices
-- Developer-facing security workflows
+<strong>Application &amp; Product Security</strong>
+<ul>
+<li>Secure code review and application testing</li>
+<li>Vulnerability assessment and remediation</li>
+<li>Secure SDLC and risk-based security practices</li>
+<li>Developer-facing security workflows</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-**DevSecOps & Security Engineering**
-
-- GitLab CI/CD security automation
-- SAST, SCA, container and secrets scanning
-- Linux and infrastructure hardening
-- Open-source tooling and reproducible testing
+<strong>DevSecOps &amp; Security Engineering</strong>
+<ul>
+<li>GitLab CI/CD security automation</li>
+<li>SAST, SCA, container and secrets scanning</li>
+<li>Linux and infrastructure hardening</li>
+<li>Open-source tooling and reproducible testing</li>
+</ul>
 
 </td>
 </tr>
