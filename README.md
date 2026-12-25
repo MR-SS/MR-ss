@@ -87,11 +87,16 @@ An empirical study of **16,763 MCP tool-description records**, examining potenti
 
 ### Upstream open-source contributions
 
-I investigate reproducible security and reliability issues and submit scoped changes with supporting evidence. Selected **submitted (not yet merged)** DefectDojo pull requests:
+I investigate reproducible security and reliability issues and submit scoped changes with supporting evidence.
 
-- [#16888 — Validate Burp Dastardly XML report structure](https://github.com/DefectDojo/django-DefectDojo/pull/16888)
+**Merged and released in [DefectDojo 3.6.200](https://github.com/DefectDojo/django-DefectDojo/releases/tag/3.6.200):**
+
 - [#16889 — Reject invalid OSV JSON scan reports](https://github.com/DefectDojo/django-DefectDojo/pull/16889)
 - [#16655 — Explain SMTP configuration in the Open Source Helm deployment](https://github.com/DefectDojo/django-DefectDojo/pull/16655)
+
+**Open for review:**
+
+- [#16888 — Validate Burp Dastardly XML report structure](https://github.com/DefectDojo/django-DefectDojo/pull/16888)
 
 <details>
 <summary><b>Working principles</b></summary>
